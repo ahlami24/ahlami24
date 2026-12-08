@@ -1,8 +1,15 @@
 # Abdulaziz Abdurahman
 
-\<p align="center">   \<strong>Backend Developer · Software Engineering Student\</strong>\<br/>   Python · FastAPI · PostgreSQL \</p>
+<p align="center">
+  <strong>Backend Developer · Software Engineering Student</strong><br/>
+  Python · FastAPI · PostgreSQL
+</p>
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/abdulaziz-dev1/](https://www.linkedin.com/in/abdulaziz-dev1/)">LinkedIn\</a> ·   \<a href="mailto\:abdulaziz.afia7\@gmail.com">Email\</a> ·   \<a href="[https://github.com/ahlami24](https://github.com/ahlami24)">GitHub\</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdulaziz-dev1/">LinkedIn</a> ·
+  <a href="mailto:abdulaziz.afia7@gmail.com">Email</a> ·
+  <a href="https://github.com/ahlami24">GitHub</a>
+</p>
 
 ---
 
@@ -14,15 +21,15 @@ I enjoy designing REST APIs, working with relational databases, implementing aut
 
 ## What I Work With
 
-| Area                    | Technologies                            |
-| ----------------------- | --------------------------------------- |
-| Languages               | Python, JavaScript, TypeScript, SQL     |
-| Backend                 | FastAPI, Node.js, Express               |
-| Databases & ORM         | PostgreSQL, SQLite, SQLAlchemy, Prisma  |
-| Validation & Migrations | Pydantic, Alembic                       |
-| Testing & Quality       | pytest, Ruff                            |
+| Area | Technologies |
+|---|---|
+| Languages | Python, JavaScript, TypeScript, SQL |
+| Backend | FastAPI, Node.js, Express |
+| Databases & ORM | PostgreSQL, SQLite, SQLAlchemy, Prisma |
+| Validation & Migrations | Pydantic, Alembic |
+| Testing & Quality | pytest, Ruff |
 | Data & Machine Learning | Pandas, NumPy, Matplotlib, scikit-learn |
-| Tools                   | Git, GitHub, Postman                    |
+| Tools | Git, GitHub, Postman |
 
 ## Featured Projects
 
@@ -76,11 +83,11 @@ A collaborative university stock management project built with **React, Node.js,
 ## Let's Connect
 
 - **LinkedIn:** [abdulaziz-dev1](https://www.linkedin.com/in/abdulaziz-dev1/)
-- **Email:** [abdulaziz.afia7@gmail.com](mailto\:abdulaziz.afia7@gmail.com)
+- **Email:** [abdulaziz.afia7@gmail.com](mailto:abdulaziz.afia7@gmail.com)
 - **GitHub:** [@ahlami24](https://github.com/ahlami24)
 
 ---
 
-\<p align="center">
-&#x20; \<em>Building practical software, one project at a time.\</em>
-\</p>
+<p align="center">
+  <em>Building practical software, one project at a time.</em>
+</p>
